@@ -20,8 +20,6 @@ Esse jogo é mais conhecido como Dead Space 2: Sabotage (Mobile).
 
 ## Créditos
 
-## Créditos
-
 - **Desenvolvimento original:** IronMonkey Studios
 - **Publicação:** Electronic Arts
 - **Remasterização (Reanimated):** [GINESTR0](https://github.com/GINESTR0/DeadSpaceReanimated)
