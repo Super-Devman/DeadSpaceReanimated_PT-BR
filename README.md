@@ -1,6 +1,6 @@
 # Dead Space Reanimated — Tradução PT-BR
 
-Tradução em português brasileiro para a versão 1.3 do Dead Space Reanimated.
+Tradução em português brasileiro para a versão 1.3 do Dead Space Reanimated. <br>
 Esse jogo é mais conhecido como Dead Space 2: Sabotage (Mobile).
 
 ## Melhorias
