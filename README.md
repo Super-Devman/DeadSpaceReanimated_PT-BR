@@ -11,7 +11,7 @@ Tradução em português brasileiro de *Dead Space Mobile*, também conhecido co
 | Gráficos | Texturas HD 2× em cenários e personagens, interface 4× e resolução nativa | Pacote de texturas HD 4× incluído, com opções de resolução, iluminação, suavização e superamostragem |
 | Personalização | Ajustes pelo arquivo `impostazioni.ini` | Inicializador em português, configuração de controles, editor de partidas e menu Extras na loja |
 | Legendas | Amarelas, com tempos revisados de acordo com os áudios | Amarelas por padrão nos modos HD e HD clássico, com ajustes de cor, tamanho e posição |
-| Download | `DeadSpaceReanimated-PTBR.apk` | `DeadSpaceRestored-R8.9.0Q-Extras-HD-b42-PTBR.apk` |
+| Download | `DeadSpaceReanimated-PTBR.apk` | `DeadSpaceRestored-Extras-HD-PTBR.apk` |
 
 Na Restored, abra **Extras** em uma loja do jogo para escolher a aparência de um traje adquirido, manter a melhor proteção disponível e ajustar os módulos de dano, armadura e créditos. A edição de iOS também inclui o rifle de pulso pesado. **Difícil** e **Pesadelo** são níveis de dificuldade da campanha. **Sem Fim** e **5 minutos para matar** são modos de sobrevivência.
 
